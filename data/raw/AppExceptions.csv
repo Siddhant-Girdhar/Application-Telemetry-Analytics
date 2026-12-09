@@ -1,0 +1,484 @@
+ExceptionId,RequestId,Timestamp,CorrelationId,ServiceName,ExceptionType,Message,Severity
+EXC000001,REQ000009,2026-10-13 08:27:00,CORR000009,ProductService,SearchTimeoutError,Product search operation timed out,Error
+EXC000002,REQ000054,2026-10-11 11:29:00,CORR000054,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Error
+EXC000003,REQ000057,2026-10-15 12:56:00,CORR000057,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Warning
+EXC000004,REQ000106,2026-10-04 13:27:00,CORR000106,AuthService,TokenExpiredError,User token has expired,Error
+EXC000005,REQ000108,2026-10-09 16:32:00,CORR000108,AuthService,TokenExpiredError,User token has expired,Error
+EXC000006,REQ000304,2026-10-29 05:04:00,CORR000304,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Error
+EXC000007,REQ000318,2026-10-27 14:49:00,CORR000318,ProductService,ProductNotFoundError,Requested product was not found,Error
+EXC000008,REQ000392,2026-10-02 04:28:00,CORR000392,ProductService,SearchTimeoutError,Product search operation timed out,Error
+EXC000009,REQ000395,2026-10-10 21:49:00,CORR000395,ProductService,SearchTimeoutError,Product search operation timed out,Error
+EXC000010,REQ000540,2026-10-02 11:53:00,CORR000540,AuthService,TokenExpiredError,User token has expired,Critical
+EXC000011,REQ000572,2026-10-21 08:30:00,CORR000572,InventoryService,InventoryUnavailableError,Inventory service is unavailable,Error
+EXC000012,REQ000582,2026-10-15 19:16:00,CORR000582,OrderService,OrderProcessingError,Unable to process customer order,Error
+EXC000013,REQ000606,2026-10-09 12:52:00,CORR000606,PaymentService,TransactionFailedError,Payment transaction could not be completed,Critical
+EXC000014,REQ000661,2026-10-11 07:16:00,CORR000661,ProductService,ProductNotFoundError,Requested product was not found,Warning
+EXC000015,REQ000798,2026-10-12 11:45:00,CORR000798,AuthService,TokenExpiredError,User token has expired,Error
+EXC000016,REQ001046,2026-10-08 20:17:00,CORR001046,InventoryService,StockUpdateError,Unable to update stock information,Error
+EXC000017,REQ001097,2026-10-14 05:22:00,CORR001097,InventoryService,StockUpdateError,Unable to update stock information,Error
+EXC000018,REQ001100,2026-10-14 15:47:00,CORR001100,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Error
+EXC000019,REQ001292,2026-10-19 09:39:00,CORR001292,InventoryService,InventoryUnavailableError,Inventory service is unavailable,Critical
+EXC000020,REQ001336,2026-10-15 13:38:00,CORR001336,ProductService,ProductNotFoundError,Requested product was not found,Error
+EXC000021,REQ001392,2026-10-09 02:13:00,CORR001392,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Error
+EXC000022,REQ001414,2026-10-06 18:57:00,CORR001414,ProductService,ProductNotFoundError,Requested product was not found,Error
+EXC000023,REQ001437,2026-10-10 21:59:00,CORR001437,AuthService,AuthenticationError,Authentication failed for request,Error
+EXC000024,REQ001461,2026-10-11 09:10:00,CORR001461,InventoryService,InventoryUnavailableError,Inventory service is unavailable,Warning
+EXC000025,REQ001475,2026-10-06 14:55:00,CORR001475,AuthService,TokenExpiredError,User token has expired,Error
+EXC000026,REQ001548,2026-10-10 18:33:00,CORR001548,AuthService,AuthenticationError,Authentication failed for request,Warning
+EXC000027,REQ001557,2026-10-10 12:06:00,CORR001557,ProductService,ProductNotFoundError,Requested product was not found,Error
+EXC000028,REQ001568,2026-10-11 11:30:00,CORR001568,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Error
+EXC000029,REQ001607,2026-10-26 19:06:00,CORR001607,AuthService,AuthenticationError,Authentication failed for request,Error
+EXC000030,REQ001739,2026-10-23 09:36:00,CORR001739,AuthService,AuthenticationError,Authentication failed for request,Error
+EXC000031,REQ001824,2026-10-08 23:32:00,CORR001824,ProductService,ProductNotFoundError,Requested product was not found,Error
+EXC000032,REQ001835,2026-10-08 18:03:00,CORR001835,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Warning
+EXC000033,REQ001920,2026-10-16 06:53:00,CORR001920,PaymentService,PaymentGatewayError,External payment gateway returned an error,Error
+EXC000034,REQ002092,2026-10-09 13:17:00,CORR002092,ProductService,ProductNotFoundError,Requested product was not found,Error
+EXC000035,REQ002138,2026-10-08 16:14:00,CORR002138,PaymentService,PaymentGatewayError,External payment gateway returned an error,Error
+EXC000036,REQ002176,2026-10-04 21:22:00,CORR002176,PaymentService,TransactionFailedError,Payment transaction could not be completed,Critical
+EXC000037,REQ002351,2026-10-19 06:21:00,CORR002351,ProductService,ProductNotFoundError,Requested product was not found,Critical
+EXC000038,REQ002395,2026-10-13 12:18:00,CORR002395,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Error
+EXC000039,REQ002403,2026-10-11 11:35:00,CORR002403,OrderService,OrderProcessingError,Unable to process customer order,Error
+EXC000040,REQ002427,2026-10-17 10:08:00,CORR002427,OrderService,OrderProcessingError,Unable to process customer order,Critical
+EXC000041,REQ002458,2026-10-27 07:47:00,CORR002458,ProductService,ProductNotFoundError,Requested product was not found,Error
+EXC000042,REQ002467,2026-10-11 11:38:00,CORR002467,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Error
+EXC000043,REQ002511,2026-10-11 11:38:00,CORR002511,OrderService,OrderProcessingError,Unable to process customer order,Error
+EXC000044,REQ002724,2026-10-10 06:34:00,CORR002724,InventoryService,InventoryUnavailableError,Inventory service is unavailable,Error
+EXC000045,REQ002810,2026-10-05 00:51:00,CORR002810,ProductService,ProductNotFoundError,Requested product was not found,Error
+EXC000046,REQ002865,2026-10-12 08:42:00,CORR002865,AuthService,TokenExpiredError,User token has expired,Error
+EXC000047,REQ003055,2026-10-28 15:46:00,CORR003055,PaymentService,PaymentGatewayError,External payment gateway returned an error,Error
+EXC000048,REQ003170,2026-10-08 22:10:00,CORR003170,ProductService,ProductNotFoundError,Requested product was not found,Error
+EXC000049,REQ003223,2026-10-07 21:41:00,CORR003223,PaymentService,TransactionFailedError,Payment transaction could not be completed,Error
+EXC000050,REQ003352,2026-10-06 19:02:00,CORR003352,AuthService,AuthenticationError,Authentication failed for request,Error
+EXC000051,REQ003466,2026-10-03 18:46:00,CORR003466,OrderService,OrderProcessingError,Unable to process customer order,Error
+EXC000052,REQ003490,2026-10-02 07:05:00,CORR003490,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Error
+EXC000053,REQ003545,2026-10-13 08:29:00,CORR003545,OrderService,OrderProcessingError,Unable to process customer order,Error
+EXC000054,REQ003634,2026-10-09 16:22:00,CORR003634,ProductService,SearchTimeoutError,Product search operation timed out,Error
+EXC000055,REQ003647,2026-10-21 19:40:00,CORR003647,PaymentService,PaymentGatewayError,External payment gateway returned an error,Error
+EXC000056,REQ003684,2026-10-06 07:56:00,CORR003684,ProductService,ProductNotFoundError,Requested product was not found,Warning
+EXC000057,REQ003707,2026-10-11 19:41:00,CORR003707,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Error
+EXC000058,REQ003717,2026-10-17 00:55:00,CORR003717,InventoryService,InventoryUnavailableError,Inventory service is unavailable,Error
+EXC000059,REQ003794,2026-10-13 14:41:00,CORR003794,OrderService,OrderProcessingError,Unable to process customer order,Critical
+EXC000060,REQ003796,2026-10-18 05:29:00,CORR003796,InventoryService,InventoryUnavailableError,Inventory service is unavailable,Error
+EXC000061,REQ003842,2026-10-30 00:04:00,CORR003842,AuthService,AuthenticationError,Authentication failed for request,Error
+EXC000062,REQ003855,2026-10-03 07:56:00,CORR003855,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Error
+EXC000063,REQ003856,2026-10-28 23:30:00,CORR003856,InventoryService,InventoryUnavailableError,Inventory service is unavailable,Error
+EXC000064,REQ004023,2026-10-07 04:40:00,CORR004023,AuthService,AuthenticationError,Authentication failed for request,Error
+EXC000065,REQ004057,2026-10-26 07:17:00,CORR004057,ProductService,SearchTimeoutError,Product search operation timed out,Warning
+EXC000066,REQ004140,2026-10-25 10:12:00,CORR004140,PaymentService,PaymentGatewayError,External payment gateway returned an error,Error
+EXC000067,REQ004198,2026-10-04 10:08:00,CORR004198,InventoryService,StockUpdateError,Unable to update stock information,Error
+EXC000068,REQ004238,2026-10-27 00:54:00,CORR004238,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Error
+EXC000069,REQ004323,2026-10-23 12:48:00,CORR004323,OrderService,OrderProcessingError,Unable to process customer order,Error
+EXC000070,REQ004333,2026-10-10 12:50:00,CORR004333,PaymentService,TransactionFailedError,Payment transaction could not be completed,Warning
+EXC000071,REQ004353,2026-10-07 11:58:00,CORR004353,InventoryService,InventoryUnavailableError,Inventory service is unavailable,Error
+EXC000072,REQ004376,2026-10-19 07:33:00,CORR004376,InventoryService,StockUpdateError,Unable to update stock information,Error
+EXC000073,REQ004453,2026-10-13 14:47:00,CORR004453,InventoryService,StockUpdateError,Unable to update stock information,Warning
+EXC000074,REQ004458,2026-10-01 09:31:00,CORR004458,InventoryService,InventoryUnavailableError,Inventory service is unavailable,Critical
+EXC000075,REQ004665,2026-10-15 01:37:00,CORR004665,AuthService,TokenExpiredError,User token has expired,Error
+EXC000076,REQ004725,2026-10-09 20:28:00,CORR004725,InventoryService,StockUpdateError,Unable to update stock information,Error
+EXC000077,REQ004791,2026-10-04 09:50:00,CORR004791,PaymentService,TransactionFailedError,Payment transaction could not be completed,Error
+EXC000078,REQ004807,2026-10-01 20:01:00,CORR004807,OrderService,OrderProcessingError,Unable to process customer order,Error
+EXC000079,REQ004828,2026-10-14 18:43:00,CORR004828,ProductService,SearchTimeoutError,Product search operation timed out,Error
+EXC000080,REQ004835,2026-10-01 05:46:00,CORR004835,PaymentService,PaymentGatewayError,External payment gateway returned an error,Error
+EXC000081,REQ004844,2026-10-29 09:40:00,CORR004844,OrderService,OrderProcessingError,Unable to process customer order,Error
+EXC000082,REQ004863,2026-10-24 13:53:00,CORR004863,OrderService,OrderProcessingError,Unable to process customer order,Critical
+EXC000083,REQ005219,2026-10-20 18:36:00,CORR005219,InventoryService,StockUpdateError,Unable to update stock information,Critical
+EXC000084,REQ005283,2026-10-10 07:49:00,CORR005283,AuthService,TokenExpiredError,User token has expired,Error
+EXC000085,REQ005647,2026-10-21 09:53:00,CORR005647,AuthService,TokenExpiredError,User token has expired,Error
+EXC000086,REQ005668,2026-10-10 20:46:00,CORR005668,PaymentService,TransactionFailedError,Payment transaction could not be completed,Error
+EXC000087,REQ005700,2026-10-12 19:51:00,CORR005700,PaymentService,PaymentGatewayError,External payment gateway returned an error,Critical
+EXC000088,REQ005733,2026-10-25 19:01:00,CORR005733,ProductService,SearchTimeoutError,Product search operation timed out,Error
+EXC000089,REQ005879,2026-10-18 07:18:00,CORR005879,AuthService,TokenExpiredError,User token has expired,Error
+EXC000090,REQ005946,2026-10-21 10:39:00,CORR005946,PaymentService,TransactionFailedError,Payment transaction could not be completed,Error
+EXC000091,REQ006026,2026-10-08 15:49:00,CORR006026,PaymentService,PaymentGatewayError,External payment gateway returned an error,Error
+EXC000092,REQ006190,2026-10-06 17:30:00,CORR006190,ProductService,SearchTimeoutError,Product search operation timed out,Error
+EXC000093,REQ006215,2026-10-10 02:40:00,CORR006215,AuthService,AuthenticationError,Authentication failed for request,Error
+EXC000094,REQ006307,2026-10-18 13:57:00,CORR006307,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Error
+EXC000095,REQ006314,2026-10-02 20:06:00,CORR006314,PaymentService,PaymentGatewayError,External payment gateway returned an error,Error
+EXC000096,REQ006409,2026-10-27 12:26:00,CORR006409,ProductService,ProductNotFoundError,Requested product was not found,Error
+EXC000097,REQ006464,2026-10-20 22:17:00,CORR006464,AuthService,AuthenticationError,Authentication failed for request,Critical
+EXC000098,REQ006622,2026-10-27 13:42:00,CORR006622,ProductService,SearchTimeoutError,Product search operation timed out,Error
+EXC000099,REQ006643,2026-10-28 01:30:00,CORR006643,InventoryService,StockUpdateError,Unable to update stock information,Error
+EXC000100,REQ006663,2026-10-23 07:43:00,CORR006663,ProductService,ProductNotFoundError,Requested product was not found,Error
+EXC000101,REQ006825,2026-10-23 12:53:00,CORR006825,ProductService,ProductNotFoundError,Requested product was not found,Error
+EXC000102,REQ006882,2026-10-01 00:11:00,CORR006882,InventoryService,StockUpdateError,Unable to update stock information,Warning
+EXC000103,REQ006885,2026-10-19 06:53:00,CORR006885,PaymentService,PaymentGatewayError,External payment gateway returned an error,Error
+EXC000104,REQ006937,2026-10-05 11:41:00,CORR006937,InventoryService,StockUpdateError,Unable to update stock information,Error
+EXC000105,REQ007041,2026-10-05 22:58:00,CORR007041,ProductService,SearchTimeoutError,Product search operation timed out,Error
+EXC000106,REQ007056,2026-10-29 11:21:00,CORR007056,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Error
+EXC000107,REQ007149,2026-10-25 12:19:00,CORR007149,PaymentService,PaymentGatewayError,External payment gateway returned an error,Error
+EXC000108,REQ007348,2026-10-20 07:52:00,CORR007348,ProductService,ProductNotFoundError,Requested product was not found,Error
+EXC000109,REQ007363,2026-10-23 22:12:00,CORR007363,OrderService,OrderProcessingError,Unable to process customer order,Error
+EXC000110,REQ007639,2026-10-12 11:18:00,CORR007639,PaymentService,TransactionFailedError,Payment transaction could not be completed,Error
+EXC000111,REQ007658,2026-10-18 11:54:00,CORR007658,PaymentService,PaymentGatewayError,External payment gateway returned an error,Error
+EXC000112,REQ007854,2026-10-16 19:49:00,CORR007854,OrderService,OrderProcessingError,Unable to process customer order,Warning
+EXC000113,REQ007857,2026-10-12 21:29:00,CORR007857,PaymentService,TransactionFailedError,Payment transaction could not be completed,Critical
+EXC000114,REQ007911,2026-10-07 08:22:00,CORR007911,OrderService,OrderProcessingError,Unable to process customer order,Error
+EXC000115,REQ007935,2026-10-28 00:19:00,CORR007935,OrderService,OrderProcessingError,Unable to process customer order,Error
+EXC000116,REQ007942,2026-10-11 20:41:00,CORR007942,PaymentService,TransactionFailedError,Payment transaction could not be completed,Error
+EXC000117,REQ008078,2026-10-14 14:57:00,CORR008078,InventoryService,StockUpdateError,Unable to update stock information,Error
+EXC000118,REQ008102,2026-10-23 21:51:00,CORR008102,PaymentService,TransactionFailedError,Payment transaction could not be completed,Critical
+EXC000119,REQ008110,2026-10-01 17:03:00,CORR008110,ProductService,SearchTimeoutError,Product search operation timed out,Warning
+EXC000120,REQ008272,2026-10-07 06:03:00,CORR008272,AuthService,AuthenticationError,Authentication failed for request,Error
+EXC000121,REQ008296,2026-10-28 13:35:00,CORR008296,OrderService,OrderProcessingError,Unable to process customer order,Error
+EXC000122,REQ008317,2026-10-22 23:06:00,CORR008317,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Error
+EXC000123,REQ008359,2026-10-24 04:15:00,CORR008359,AuthService,TokenExpiredError,User token has expired,Error
+EXC000124,REQ008468,2026-10-05 03:50:00,CORR008468,ProductService,ProductNotFoundError,Requested product was not found,Critical
+EXC000125,REQ008551,2026-10-22 12:44:00,CORR008551,OrderService,OrderProcessingError,Unable to process customer order,Error
+EXC000126,REQ008636,2026-10-09 01:50:00,CORR008636,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Warning
+EXC000127,REQ008688,2026-10-16 13:45:00,CORR008688,AuthService,AuthenticationError,Authentication failed for request,Error
+EXC000128,REQ008744,2026-10-18 02:36:00,CORR008744,ProductService,ProductNotFoundError,Requested product was not found,Error
+EXC000129,REQ008766,2026-10-23 01:46:00,CORR008766,ProductService,SearchTimeoutError,Product search operation timed out,Critical
+EXC000130,REQ008767,2026-10-26 23:42:00,CORR008767,OrderService,OrderProcessingError,Unable to process customer order,Error
+EXC000131,REQ008861,2026-10-20 14:02:00,CORR008861,InventoryService,StockUpdateError,Unable to update stock information,Warning
+EXC000132,REQ008922,2026-10-06 21:15:00,CORR008922,AuthService,TokenExpiredError,User token has expired,Error
+EXC000133,REQ009066,2026-10-15 03:09:00,CORR009066,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Error
+EXC000134,REQ009097,2026-10-22 08:58:00,CORR009097,AuthService,AuthenticationError,Authentication failed for request,Critical
+EXC000135,REQ009191,2026-10-11 10:27:00,CORR009191,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Error
+EXC000136,REQ009224,2026-10-11 21:52:00,CORR009224,InventoryService,StockUpdateError,Unable to update stock information,Error
+EXC000137,REQ009237,2026-10-09 10:37:00,CORR009237,InventoryService,StockUpdateError,Unable to update stock information,Error
+EXC000138,REQ009258,2026-10-07 02:25:00,CORR009258,PaymentService,PaymentGatewayError,External payment gateway returned an error,Error
+EXC000139,REQ009333,2026-10-02 01:58:00,CORR009333,ProductService,ProductNotFoundError,Requested product was not found,Error
+EXC000140,REQ009405,2026-10-01 09:55:00,CORR009405,OrderService,OrderProcessingError,Unable to process customer order,Error
+EXC000141,REQ009496,2026-10-26 23:29:00,CORR009496,ProductService,ProductNotFoundError,Requested product was not found,Critical
+EXC000142,REQ009497,2026-10-14 18:13:00,CORR009497,ProductService,SearchTimeoutError,Product search operation timed out,Error
+EXC000143,REQ009689,2026-10-23 03:21:00,CORR009689,AuthService,TokenExpiredError,User token has expired,Error
+EXC000144,REQ009690,2026-10-13 21:00:00,CORR009690,AuthService,AuthenticationError,Authentication failed for request,Error
+EXC000145,REQ009813,2026-10-08 01:37:00,CORR009813,OrderService,OrderProcessingError,Unable to process customer order,Error
+EXC000146,REQ009990,2026-10-16 11:53:00,CORR009990,InventoryService,InventoryUnavailableError,Inventory service is unavailable,Warning
+EXC000147,REQ010019,2026-10-24 05:13:00,CORR010019,PaymentService,TransactionFailedError,Payment transaction could not be completed,Error
+EXC000148,REQ010058,2026-10-16 01:01:00,CORR010058,OrderService,OrderProcessingError,Unable to process customer order,Critical
+EXC000149,REQ010097,2026-10-20 02:07:00,CORR010097,ProductService,SearchTimeoutError,Product search operation timed out,Error
+EXC000150,REQ010098,2026-10-18 23:46:00,CORR010098,AuthService,AuthenticationError,Authentication failed for request,Error
+EXC000151,REQ010135,2026-10-12 07:55:00,CORR010135,PaymentService,TransactionFailedError,Payment transaction could not be completed,Error
+EXC000152,REQ010173,2026-10-18 14:34:00,CORR010173,ProductService,ProductNotFoundError,Requested product was not found,Error
+EXC000153,REQ010205,2026-10-04 03:29:00,CORR010205,ProductService,SearchTimeoutError,Product search operation timed out,Error
+EXC000154,REQ010299,2026-10-03 03:47:00,CORR010299,AuthService,AuthenticationError,Authentication failed for request,Critical
+EXC000155,REQ010321,2026-10-02 07:07:00,CORR010321,OrderService,OrderProcessingError,Unable to process customer order,Critical
+EXC000156,REQ010429,2026-10-11 13:58:00,CORR010429,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Error
+EXC000157,REQ010490,2026-10-27 20:47:00,CORR010490,ProductService,ProductNotFoundError,Requested product was not found,Warning
+EXC000158,REQ010516,2026-10-02 05:17:00,CORR010516,PaymentService,TransactionFailedError,Payment transaction could not be completed,Error
+EXC000159,REQ010581,2026-10-12 12:35:00,CORR010581,InventoryService,StockUpdateError,Unable to update stock information,Error
+EXC000160,REQ010786,2026-10-04 02:20:00,CORR010786,InventoryService,StockUpdateError,Unable to update stock information,Error
+EXC000161,REQ010886,2026-10-20 10:30:00,CORR010886,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Error
+EXC000162,REQ010923,2026-10-26 17:10:00,CORR010923,AuthService,AuthenticationError,Authentication failed for request,Error
+EXC000163,REQ010971,2026-10-22 20:48:00,CORR010971,AuthService,AuthenticationError,Authentication failed for request,Error
+EXC000164,REQ011079,2026-10-01 19:46:00,CORR011079,ProductService,SearchTimeoutError,Product search operation timed out,Error
+EXC000165,REQ011111,2026-10-04 13:39:00,CORR011111,AuthService,AuthenticationError,Authentication failed for request,Error
+EXC000166,REQ011135,2026-10-15 18:39:00,CORR011135,PaymentService,TransactionFailedError,Payment transaction could not be completed,Error
+EXC000167,REQ011255,2026-10-28 13:37:00,CORR011255,ProductService,ProductNotFoundError,Requested product was not found,Error
+EXC000168,REQ011265,2026-10-27 14:33:00,CORR011265,PaymentService,TransactionFailedError,Payment transaction could not be completed,Error
+EXC000169,REQ011392,2026-10-15 23:06:00,CORR011392,InventoryService,StockUpdateError,Unable to update stock information,Error
+EXC000170,REQ011430,2026-10-08 15:08:00,CORR011430,ProductService,ProductNotFoundError,Requested product was not found,Error
+EXC000171,REQ011436,2026-10-18 09:38:00,CORR011436,InventoryService,InventoryUnavailableError,Inventory service is unavailable,Error
+EXC000172,REQ011450,2026-10-29 18:29:00,CORR011450,ProductService,ProductNotFoundError,Requested product was not found,Critical
+EXC000173,REQ011467,2026-10-20 18:49:00,CORR011467,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Error
+EXC000174,REQ011642,2026-10-30 14:25:00,CORR011642,PaymentService,PaymentGatewayError,External payment gateway returned an error,Error
+EXC000175,REQ011649,2026-10-25 10:56:00,CORR011649,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Warning
+EXC000176,REQ011711,2026-10-07 19:02:00,CORR011711,InventoryService,InventoryUnavailableError,Inventory service is unavailable,Warning
+EXC000177,REQ011731,2026-10-11 00:22:00,CORR011731,ProductService,ProductNotFoundError,Requested product was not found,Error
+EXC000178,REQ011743,2026-10-20 01:07:00,CORR011743,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Error
+EXC000179,REQ011803,2026-10-06 16:02:00,CORR011803,ProductService,ProductNotFoundError,Requested product was not found,Error
+EXC000180,REQ011849,2026-10-07 02:13:00,CORR011849,AuthService,TokenExpiredError,User token has expired,Error
+EXC000181,REQ011891,2026-10-06 15:57:00,CORR011891,ProductService,SearchTimeoutError,Product search operation timed out,Critical
+EXC000182,REQ011912,2026-10-01 05:06:00,CORR011912,ProductService,ProductNotFoundError,Requested product was not found,Warning
+EXC000183,REQ011939,2026-10-11 10:51:00,CORR011939,OrderService,OrderProcessingError,Unable to process customer order,Critical
+EXC000184,REQ012041,2026-10-02 18:03:00,CORR012041,PaymentService,TransactionFailedError,Payment transaction could not be completed,Warning
+EXC000185,REQ012220,2026-10-11 11:15:00,CORR012220,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Error
+EXC000186,REQ012253,2026-10-13 00:31:00,CORR012253,PaymentService,PaymentGatewayError,External payment gateway returned an error,Error
+EXC000187,REQ012311,2026-10-09 08:05:00,CORR012311,PaymentService,TransactionFailedError,Payment transaction could not be completed,Error
+EXC000188,REQ012373,2026-10-19 08:41:00,CORR012373,ProductService,SearchTimeoutError,Product search operation timed out,Warning
+EXC000189,REQ012471,2026-10-08 00:14:00,CORR012471,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Warning
+EXC000190,REQ012769,2026-10-18 01:44:00,CORR012769,OrderService,OrderProcessingError,Unable to process customer order,Critical
+EXC000191,REQ012798,2026-10-02 00:31:00,CORR012798,PaymentService,PaymentGatewayError,External payment gateway returned an error,Critical
+EXC000192,REQ012800,2026-10-22 21:07:00,CORR012800,OrderService,OrderProcessingError,Unable to process customer order,Critical
+EXC000193,REQ012834,2026-10-22 00:54:00,CORR012834,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Error
+EXC000194,REQ012920,2026-10-01 05:31:00,CORR012920,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Error
+EXC000195,REQ012929,2026-10-21 01:32:00,CORR012929,OrderService,OrderProcessingError,Unable to process customer order,Warning
+EXC000196,REQ013027,2026-10-09 01:14:00,CORR013027,InventoryService,InventoryUnavailableError,Inventory service is unavailable,Critical
+EXC000197,REQ013267,2026-10-04 17:37:00,CORR013267,OrderService,OrderProcessingError,Unable to process customer order,Error
+EXC000198,REQ013307,2026-10-03 10:24:00,CORR013307,ProductService,ProductNotFoundError,Requested product was not found,Error
+EXC000199,REQ013327,2026-10-15 15:58:00,CORR013327,PaymentService,TransactionFailedError,Payment transaction could not be completed,Error
+EXC000200,REQ013442,2026-10-18 17:16:00,CORR013442,ProductService,SearchTimeoutError,Product search operation timed out,Error
+EXC000201,REQ013456,2026-10-02 19:55:00,CORR013456,ProductService,ProductNotFoundError,Requested product was not found,Error
+EXC000202,REQ013475,2026-10-05 04:43:00,CORR013475,InventoryService,InventoryUnavailableError,Inventory service is unavailable,Error
+EXC000203,REQ013563,2026-10-03 00:59:00,CORR013563,PaymentService,PaymentGatewayError,External payment gateway returned an error,Error
+EXC000204,REQ013593,2026-10-15 08:09:00,CORR013593,InventoryService,StockUpdateError,Unable to update stock information,Error
+EXC000205,REQ013659,2026-10-02 10:45:00,CORR013659,PaymentService,PaymentGatewayError,External payment gateway returned an error,Critical
+EXC000206,REQ013685,2026-10-26 14:13:00,CORR013685,PaymentService,TransactionFailedError,Payment transaction could not be completed,Error
+EXC000207,REQ013698,2026-10-19 02:31:00,CORR013698,ProductService,SearchTimeoutError,Product search operation timed out,Warning
+EXC000208,REQ013740,2026-10-21 22:21:00,CORR013740,OrderService,OrderProcessingError,Unable to process customer order,Warning
+EXC000209,REQ013755,2026-10-03 05:10:00,CORR013755,OrderService,OrderProcessingError,Unable to process customer order,Error
+EXC000210,REQ013762,2026-10-18 14:12:00,CORR013762,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Error
+EXC000211,REQ013837,2026-10-16 18:40:00,CORR013837,AuthService,AuthenticationError,Authentication failed for request,Critical
+EXC000212,REQ013871,2026-10-12 07:00:00,CORR013871,PaymentService,PaymentGatewayError,External payment gateway returned an error,Error
+EXC000213,REQ013918,2026-10-16 00:33:00,CORR013918,OrderService,OrderProcessingError,Unable to process customer order,Error
+EXC000214,REQ014102,2026-10-09 09:45:00,CORR014102,InventoryService,StockUpdateError,Unable to update stock information,Error
+EXC000215,REQ014172,2026-10-01 11:49:00,CORR014172,ProductService,ProductNotFoundError,Requested product was not found,Error
+EXC000216,REQ014192,2026-10-30 01:14:00,CORR014192,ProductService,SearchTimeoutError,Product search operation timed out,Error
+EXC000217,REQ014233,2026-10-05 06:48:00,CORR014233,AuthService,TokenExpiredError,User token has expired,Error
+EXC000218,REQ014249,2026-10-14 13:03:00,CORR014249,PaymentService,TransactionFailedError,Payment transaction could not be completed,Warning
+EXC000219,REQ014352,2026-10-18 14:24:00,CORR014352,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Error
+EXC000220,REQ014355,2026-10-25 09:57:00,CORR014355,PaymentService,PaymentGatewayError,External payment gateway returned an error,Warning
+EXC000221,REQ014417,2026-10-06 15:33:00,CORR014417,ProductService,SearchTimeoutError,Product search operation timed out,Critical
+EXC000222,REQ014446,2026-10-27 21:46:00,CORR014446,ProductService,SearchTimeoutError,Product search operation timed out,Error
+EXC000223,REQ014587,2026-10-20 17:32:00,CORR014587,ProductService,SearchTimeoutError,Product search operation timed out,Error
+EXC000224,REQ014621,2026-10-10 12:16:00,CORR014621,OrderService,OrderProcessingError,Unable to process customer order,Error
+EXC000225,REQ014646,2026-10-07 02:10:00,CORR014646,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Error
+EXC000226,REQ014708,2026-10-30 22:16:00,CORR014708,AuthService,TokenExpiredError,User token has expired,Critical
+EXC000227,REQ014711,2026-10-07 04:19:00,CORR014711,ProductService,SearchTimeoutError,Product search operation timed out,Error
+EXC000228,REQ014724,2026-10-02 00:04:00,CORR014724,ProductService,ProductNotFoundError,Requested product was not found,Error
+EXC000229,REQ014816,2026-10-09 02:38:00,CORR014816,ProductService,SearchTimeoutError,Product search operation timed out,Error
+EXC000230,REQ014876,2026-10-24 05:46:00,CORR014876,ProductService,SearchTimeoutError,Product search operation timed out,Error
+EXC000231,REQ014935,2026-10-21 09:08:00,CORR014935,ProductService,SearchTimeoutError,Product search operation timed out,Error
+EXC000232,REQ014944,2026-10-12 08:14:00,CORR014944,ProductService,SearchTimeoutError,Product search operation timed out,Warning
+EXC000233,REQ014975,2026-10-04 01:18:00,CORR014975,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Error
+EXC000234,REQ015101,2026-10-20 01:02:00,CORR015101,InventoryService,InventoryUnavailableError,Inventory service is unavailable,Error
+EXC000235,REQ015125,2026-10-29 23:25:00,CORR015125,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Error
+EXC000236,REQ015158,2026-10-20 17:23:00,CORR015158,PaymentService,TransactionFailedError,Payment transaction could not be completed,Warning
+EXC000237,REQ015255,2026-10-24 12:10:00,CORR015255,AuthService,AuthenticationError,Authentication failed for request,Error
+EXC000238,REQ015258,2026-10-08 15:19:00,CORR015258,ProductService,SearchTimeoutError,Product search operation timed out,Error
+EXC000239,REQ015274,2026-10-11 17:56:00,CORR015274,InventoryService,InventoryUnavailableError,Inventory service is unavailable,Error
+EXC000240,REQ015331,2026-10-06 11:06:00,CORR015331,AuthService,TokenExpiredError,User token has expired,Error
+EXC000241,REQ015369,2026-10-25 21:34:00,CORR015369,AuthService,TokenExpiredError,User token has expired,Error
+EXC000242,REQ015393,2026-10-25 09:59:00,CORR015393,PaymentService,TransactionFailedError,Payment transaction could not be completed,Error
+EXC000243,REQ015534,2026-10-29 19:06:00,CORR015534,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Error
+EXC000244,REQ015627,2026-10-20 22:21:00,CORR015627,OrderService,OrderProcessingError,Unable to process customer order,Warning
+EXC000245,REQ015633,2026-10-09 13:53:00,CORR015633,ProductService,SearchTimeoutError,Product search operation timed out,Error
+EXC000246,REQ015658,2026-10-06 17:19:00,CORR015658,AuthService,AuthenticationError,Authentication failed for request,Critical
+EXC000247,REQ015777,2026-10-20 00:32:00,CORR015777,ProductService,ProductNotFoundError,Requested product was not found,Error
+EXC000248,REQ015798,2026-10-14 13:12:00,CORR015798,AuthService,TokenExpiredError,User token has expired,Warning
+EXC000249,REQ015848,2026-10-12 22:54:00,CORR015848,InventoryService,StockUpdateError,Unable to update stock information,Critical
+EXC000250,REQ015885,2026-10-13 06:13:00,CORR015885,PaymentService,PaymentGatewayError,External payment gateway returned an error,Error
+EXC000251,REQ015894,2026-10-30 09:29:00,CORR015894,ProductService,ProductNotFoundError,Requested product was not found,Error
+EXC000252,REQ015910,2026-10-17 11:40:00,CORR015910,PaymentService,PaymentGatewayError,External payment gateway returned an error,Error
+EXC000253,REQ015933,2026-10-03 09:50:00,CORR015933,ProductService,ProductNotFoundError,Requested product was not found,Error
+EXC000254,REQ015935,2026-10-05 19:00:00,CORR015935,PaymentService,PaymentGatewayError,External payment gateway returned an error,Critical
+EXC000255,REQ015940,2026-10-25 14:05:00,CORR015940,PaymentService,PaymentGatewayError,External payment gateway returned an error,Error
+EXC000256,REQ015964,2026-10-15 15:08:00,CORR015964,OrderService,OrderProcessingError,Unable to process customer order,Error
+EXC000257,REQ016000,2026-10-14 15:27:00,CORR016000,OrderService,OrderProcessingError,Unable to process customer order,Critical
+EXC000258,REQ016003,2026-10-26 23:06:00,CORR016003,PaymentService,PaymentGatewayError,External payment gateway returned an error,Error
+EXC000259,REQ016037,2026-10-06 11:27:00,CORR016037,ProductService,ProductNotFoundError,Requested product was not found,Error
+EXC000260,REQ016041,2026-10-06 04:50:00,CORR016041,InventoryService,InventoryUnavailableError,Inventory service is unavailable,Error
+EXC000261,REQ016048,2026-10-03 04:21:00,CORR016048,PaymentService,PaymentGatewayError,External payment gateway returned an error,Error
+EXC000262,REQ016082,2026-10-01 21:15:00,CORR016082,PaymentService,TransactionFailedError,Payment transaction could not be completed,Error
+EXC000263,REQ016097,2026-10-12 21:17:00,CORR016097,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Error
+EXC000264,REQ016130,2026-10-01 02:10:00,CORR016130,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Critical
+EXC000265,REQ016188,2026-10-09 18:27:00,CORR016188,PaymentService,PaymentGatewayError,External payment gateway returned an error,Error
+EXC000266,REQ016194,2026-10-22 08:20:00,CORR016194,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Error
+EXC000267,REQ016256,2026-10-25 18:46:00,CORR016256,InventoryService,InventoryUnavailableError,Inventory service is unavailable,Error
+EXC000268,REQ016302,2026-10-27 08:15:00,CORR016302,PaymentService,PaymentGatewayError,External payment gateway returned an error,Warning
+EXC000269,REQ016401,2026-10-24 13:35:00,CORR016401,OrderService,OrderProcessingError,Unable to process customer order,Error
+EXC000270,REQ016410,2026-10-23 12:47:00,CORR016410,PaymentService,PaymentGatewayError,External payment gateway returned an error,Error
+EXC000271,REQ016455,2026-10-17 07:42:00,CORR016455,InventoryService,InventoryUnavailableError,Inventory service is unavailable,Error
+EXC000272,REQ016476,2026-10-07 01:37:00,CORR016476,InventoryService,StockUpdateError,Unable to update stock information,Critical
+EXC000273,REQ016546,2026-10-18 00:37:00,CORR016546,ProductService,ProductNotFoundError,Requested product was not found,Critical
+EXC000274,REQ016554,2026-10-04 12:51:00,CORR016554,InventoryService,InventoryUnavailableError,Inventory service is unavailable,Critical
+EXC000275,REQ016783,2026-10-09 06:53:00,CORR016783,InventoryService,InventoryUnavailableError,Inventory service is unavailable,Error
+EXC000276,REQ016798,2026-10-10 15:06:00,CORR016798,OrderService,OrderProcessingError,Unable to process customer order,Error
+EXC000277,REQ016816,2026-10-30 02:53:00,CORR016816,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Warning
+EXC000278,REQ016891,2026-10-13 21:36:00,CORR016891,PaymentService,PaymentGatewayError,External payment gateway returned an error,Error
+EXC000279,REQ017129,2026-10-16 14:04:00,CORR017129,PaymentService,PaymentGatewayError,External payment gateway returned an error,Error
+EXC000280,REQ017135,2026-10-19 21:34:00,CORR017135,OrderService,OrderProcessingError,Unable to process customer order,Warning
+EXC000281,REQ017145,2026-10-05 01:24:00,CORR017145,ProductService,ProductNotFoundError,Requested product was not found,Critical
+EXC000282,REQ017285,2026-10-17 23:23:00,CORR017285,InventoryService,StockUpdateError,Unable to update stock information,Critical
+EXC000283,REQ017319,2026-10-14 15:19:00,CORR017319,ProductService,ProductNotFoundError,Requested product was not found,Error
+EXC000284,REQ017328,2026-10-16 20:30:00,CORR017328,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Error
+EXC000285,REQ017446,2026-10-18 04:22:00,CORR017446,PaymentService,TransactionFailedError,Payment transaction could not be completed,Error
+EXC000286,REQ017561,2026-10-24 22:07:00,CORR017561,InventoryService,InventoryUnavailableError,Inventory service is unavailable,Error
+EXC000287,REQ017664,2026-10-09 14:07:00,CORR017664,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Error
+EXC000288,REQ017673,2026-10-30 14:44:00,CORR017673,OrderService,OrderProcessingError,Unable to process customer order,Warning
+EXC000289,REQ017765,2026-10-09 17:58:00,CORR017765,InventoryService,StockUpdateError,Unable to update stock information,Critical
+EXC000290,REQ017848,2026-10-25 10:06:00,CORR017848,PaymentService,PaymentGatewayError,External payment gateway returned an error,Error
+EXC000291,REQ017916,2026-10-14 21:03:00,CORR017916,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Critical
+EXC000292,REQ017921,2026-10-03 22:12:00,CORR017921,ProductService,ProductNotFoundError,Requested product was not found,Error
+EXC000293,REQ018001,2026-10-18 09:01:00,CORR018001,InventoryService,InventoryUnavailableError,Inventory service is unavailable,Error
+EXC000294,REQ018232,2026-10-13 07:59:00,CORR018232,InventoryService,InventoryUnavailableError,Inventory service is unavailable,Warning
+EXC000295,REQ018402,2026-10-14 16:11:00,CORR018402,ProductService,SearchTimeoutError,Product search operation timed out,Error
+EXC000296,REQ018437,2026-10-28 21:40:00,CORR018437,ProductService,ProductNotFoundError,Requested product was not found,Error
+EXC000297,REQ018457,2026-10-26 13:11:00,CORR018457,ProductService,ProductNotFoundError,Requested product was not found,Error
+EXC000298,REQ018460,2026-10-22 18:28:00,CORR018460,AuthService,AuthenticationError,Authentication failed for request,Warning
+EXC000299,REQ018571,2026-10-03 23:24:00,CORR018571,AuthService,TokenExpiredError,User token has expired,Error
+EXC000300,REQ018654,2026-10-15 01:37:00,CORR018654,PaymentService,PaymentGatewayError,External payment gateway returned an error,Error
+EXC000301,REQ018659,2026-10-21 13:22:00,CORR018659,AuthService,AuthenticationError,Authentication failed for request,Error
+EXC000302,REQ018770,2026-10-07 00:57:00,CORR018770,ProductService,ProductNotFoundError,Requested product was not found,Warning
+EXC000303,REQ018845,2026-10-18 02:31:00,CORR018845,OrderService,OrderProcessingError,Unable to process customer order,Error
+EXC000304,REQ018941,2026-10-24 03:37:00,CORR018941,AuthService,TokenExpiredError,User token has expired,Error
+EXC000305,REQ018972,2026-10-14 22:35:00,CORR018972,OrderService,OrderProcessingError,Unable to process customer order,Error
+EXC000306,REQ019032,2026-10-28 04:53:00,CORR019032,OrderService,OrderProcessingError,Unable to process customer order,Error
+EXC000307,REQ019043,2026-10-03 12:03:00,CORR019043,OrderService,OrderProcessingError,Unable to process customer order,Error
+EXC000308,REQ019111,2026-10-28 07:19:00,CORR019111,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Critical
+EXC000309,REQ019163,2026-10-23 11:29:00,CORR019163,OrderService,OrderProcessingError,Unable to process customer order,Error
+EXC000310,REQ019175,2026-10-20 16:07:00,CORR019175,InventoryService,InventoryUnavailableError,Inventory service is unavailable,Error
+EXC000311,REQ019211,2026-10-24 19:46:00,CORR019211,InventoryService,InventoryUnavailableError,Inventory service is unavailable,Error
+EXC000312,REQ019310,2026-10-17 01:18:00,CORR019310,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Error
+EXC000313,REQ019361,2026-10-06 21:36:00,CORR019361,AuthService,AuthenticationError,Authentication failed for request,Warning
+EXC000314,REQ019372,2026-10-12 22:06:00,CORR019372,AuthService,TokenExpiredError,User token has expired,Error
+EXC000315,REQ019378,2026-10-12 00:55:00,CORR019378,ProductService,SearchTimeoutError,Product search operation timed out,Error
+EXC000316,REQ019396,2026-10-15 05:19:00,CORR019396,PaymentService,TransactionFailedError,Payment transaction could not be completed,Error
+EXC000317,REQ019588,2026-10-26 12:24:00,CORR019588,PaymentService,PaymentGatewayError,External payment gateway returned an error,Warning
+EXC000318,REQ019596,2026-10-24 04:10:00,CORR019596,AuthService,AuthenticationError,Authentication failed for request,Warning
+EXC000319,REQ019635,2026-10-25 12:49:00,CORR019635,ProductService,ProductNotFoundError,Requested product was not found,Error
+EXC000320,REQ019716,2026-10-27 01:19:00,CORR019716,PaymentService,TransactionFailedError,Payment transaction could not be completed,Warning
+EXC000321,REQ019734,2026-10-29 18:09:00,CORR019734,AuthService,AuthenticationError,Authentication failed for request,Error
+EXC000322,REQ019746,2026-10-07 09:25:00,CORR019746,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Error
+EXC000323,REQ019764,2026-10-23 13:05:00,CORR019764,OrderService,OrderProcessingError,Unable to process customer order,Warning
+EXC000324,REQ019782,2026-10-09 07:48:00,CORR019782,ProductService,ProductNotFoundError,Requested product was not found,Error
+EXC000325,REQ019808,2026-10-11 10:10:00,CORR019808,OrderService,OrderProcessingError,Unable to process customer order,Error
+EXC000326,REQ019816,2026-10-07 15:46:00,CORR019816,OrderService,OrderProcessingError,Unable to process customer order,Error
+EXC000327,REQ019935,2026-10-05 10:20:00,CORR019935,ProductService,ProductNotFoundError,Requested product was not found,Error
+EXC000328,REQ020112,2026-10-22 17:36:00,CORR020112,AuthService,TokenExpiredError,User token has expired,Error
+EXC000329,REQ020159,2026-10-18 21:21:00,CORR020159,ProductService,SearchTimeoutError,Product search operation timed out,Error
+EXC000330,REQ020206,2026-10-29 17:41:00,CORR020206,ProductService,ProductNotFoundError,Requested product was not found,Error
+EXC000331,REQ020220,2026-10-19 16:21:00,CORR020220,OrderService,OrderProcessingError,Unable to process customer order,Error
+EXC000332,REQ020293,2026-10-11 11:48:00,CORR020293,OrderService,OrderProcessingError,Unable to process customer order,Warning
+EXC000333,REQ020453,2026-10-01 01:22:00,CORR020453,OrderService,OrderProcessingError,Unable to process customer order,Error
+EXC000334,REQ020455,2026-10-14 23:46:00,CORR020455,OrderService,OrderProcessingError,Unable to process customer order,Warning
+EXC000335,REQ020477,2026-10-21 06:48:00,CORR020477,AuthService,AuthenticationError,Authentication failed for request,Error
+EXC000336,REQ020506,2026-10-03 22:38:00,CORR020506,PaymentService,TransactionFailedError,Payment transaction could not be completed,Error
+EXC000337,REQ020517,2026-10-05 00:42:00,CORR020517,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Critical
+EXC000338,REQ020751,2026-10-22 15:11:00,CORR020751,ProductService,ProductNotFoundError,Requested product was not found,Critical
+EXC000339,REQ020839,2026-10-09 11:09:00,CORR020839,ProductService,ProductNotFoundError,Requested product was not found,Error
+EXC000340,REQ020900,2026-10-20 01:47:00,CORR020900,AuthService,TokenExpiredError,User token has expired,Error
+EXC000341,REQ020999,2026-10-18 01:47:00,CORR020999,PaymentService,PaymentGatewayError,External payment gateway returned an error,Error
+EXC000342,REQ021038,2026-10-03 04:06:00,CORR021038,PaymentService,PaymentGatewayError,External payment gateway returned an error,Error
+EXC000343,REQ021101,2026-10-16 08:21:00,CORR021101,PaymentService,PaymentGatewayError,External payment gateway returned an error,Critical
+EXC000344,REQ021142,2026-10-06 01:53:00,CORR021142,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Warning
+EXC000345,REQ021229,2026-10-14 20:56:00,CORR021229,PaymentService,PaymentGatewayError,External payment gateway returned an error,Error
+EXC000346,REQ021354,2026-10-07 06:58:00,CORR021354,PaymentService,TransactionFailedError,Payment transaction could not be completed,Error
+EXC000347,REQ021369,2026-10-25 17:19:00,CORR021369,PaymentService,TransactionFailedError,Payment transaction could not be completed,Error
+EXC000348,REQ021375,2026-10-17 13:09:00,CORR021375,PaymentService,PaymentGatewayError,External payment gateway returned an error,Error
+EXC000349,REQ021387,2026-10-01 11:37:00,CORR021387,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Error
+EXC000350,REQ021491,2026-10-24 15:57:00,CORR021491,InventoryService,InventoryUnavailableError,Inventory service is unavailable,Warning
+EXC000351,REQ021654,2026-10-18 09:35:00,CORR021654,AuthService,TokenExpiredError,User token has expired,Error
+EXC000352,REQ021693,2026-10-11 10:33:00,CORR021693,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Error
+EXC000353,REQ021783,2026-10-24 03:36:00,CORR021783,ProductService,SearchTimeoutError,Product search operation timed out,Error
+EXC000354,REQ021808,2026-10-22 20:56:00,CORR021808,PaymentService,TransactionFailedError,Payment transaction could not be completed,Error
+EXC000355,REQ021908,2026-10-04 20:08:00,CORR021908,ProductService,ProductNotFoundError,Requested product was not found,Error
+EXC000356,REQ021936,2026-10-21 12:34:00,CORR021936,AuthService,TokenExpiredError,User token has expired,Error
+EXC000357,REQ021970,2026-10-20 02:48:00,CORR021970,ProductService,SearchTimeoutError,Product search operation timed out,Warning
+EXC000358,REQ022042,2026-10-07 18:26:00,CORR022042,InventoryService,InventoryUnavailableError,Inventory service is unavailable,Error
+EXC000359,REQ022077,2026-10-09 00:29:00,CORR022077,AuthService,TokenExpiredError,User token has expired,Error
+EXC000360,REQ022112,2026-10-04 05:54:00,CORR022112,ProductService,SearchTimeoutError,Product search operation timed out,Error
+EXC000361,REQ022151,2026-10-07 16:44:00,CORR022151,PaymentService,PaymentGatewayError,External payment gateway returned an error,Critical
+EXC000362,REQ022234,2026-10-17 11:55:00,CORR022234,InventoryService,InventoryUnavailableError,Inventory service is unavailable,Error
+EXC000363,REQ022377,2026-10-12 06:30:00,CORR022377,ProductService,SearchTimeoutError,Product search operation timed out,Error
+EXC000364,REQ022395,2026-10-28 09:49:00,CORR022395,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Error
+EXC000365,REQ022573,2026-10-30 20:22:00,CORR022573,AuthService,TokenExpiredError,User token has expired,Error
+EXC000366,REQ022575,2026-10-18 19:36:00,CORR022575,AuthService,TokenExpiredError,User token has expired,Warning
+EXC000367,REQ022596,2026-10-16 03:24:00,CORR022596,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Error
+EXC000368,REQ022827,2026-10-14 16:20:00,CORR022827,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Error
+EXC000369,REQ022838,2026-10-22 12:31:00,CORR022838,ProductService,ProductNotFoundError,Requested product was not found,Error
+EXC000370,REQ022855,2026-10-05 02:31:00,CORR022855,PaymentService,PaymentGatewayError,External payment gateway returned an error,Error
+EXC000371,REQ022898,2026-10-14 02:14:00,CORR022898,InventoryService,InventoryUnavailableError,Inventory service is unavailable,Error
+EXC000372,REQ022949,2026-10-23 01:45:00,CORR022949,ProductService,SearchTimeoutError,Product search operation timed out,Error
+EXC000373,REQ022965,2026-10-15 07:18:00,CORR022965,InventoryService,StockUpdateError,Unable to update stock information,Error
+EXC000374,REQ022983,2026-10-06 03:52:00,CORR022983,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Error
+EXC000375,REQ022996,2026-10-08 04:24:00,CORR022996,PaymentService,PaymentGatewayError,External payment gateway returned an error,Warning
+EXC000376,REQ023059,2026-10-27 10:45:00,CORR023059,PaymentService,TransactionFailedError,Payment transaction could not be completed,Error
+EXC000377,REQ023106,2026-10-12 21:17:00,CORR023106,PaymentService,PaymentGatewayError,External payment gateway returned an error,Error
+EXC000378,REQ023124,2026-10-22 22:05:00,CORR023124,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Error
+EXC000379,REQ023211,2026-10-05 15:43:00,CORR023211,AuthService,TokenExpiredError,User token has expired,Critical
+EXC000380,REQ023352,2026-10-20 23:13:00,CORR023352,AuthService,AuthenticationError,Authentication failed for request,Error
+EXC000381,REQ023403,2026-10-09 16:07:00,CORR023403,ProductService,SearchTimeoutError,Product search operation timed out,Error
+EXC000382,REQ023463,2026-10-13 23:39:00,CORR023463,InventoryService,StockUpdateError,Unable to update stock information,Error
+EXC000383,REQ023505,2026-10-30 14:00:00,CORR023505,ProductService,SearchTimeoutError,Product search operation timed out,Error
+EXC000384,REQ023509,2026-10-05 23:07:00,CORR023509,PaymentService,PaymentGatewayError,External payment gateway returned an error,Critical
+EXC000385,REQ023539,2026-10-30 06:12:00,CORR023539,ProductService,SearchTimeoutError,Product search operation timed out,Error
+EXC000386,REQ023614,2026-10-04 01:46:00,CORR023614,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Error
+EXC000387,REQ023671,2026-10-13 03:59:00,CORR023671,ProductService,SearchTimeoutError,Product search operation timed out,Error
+EXC000388,REQ023801,2026-10-25 11:03:00,CORR023801,AuthService,TokenExpiredError,User token has expired,Error
+EXC000389,REQ023893,2026-10-24 20:47:00,CORR023893,ProductService,ProductNotFoundError,Requested product was not found,Warning
+EXC000390,REQ023916,2026-10-14 15:05:00,CORR023916,OrderService,OrderProcessingError,Unable to process customer order,Error
+EXC000391,REQ023934,2026-10-19 16:11:00,CORR023934,PaymentService,PaymentGatewayError,External payment gateway returned an error,Error
+EXC000392,REQ023961,2026-10-06 15:48:00,CORR023961,PaymentService,TransactionFailedError,Payment transaction could not be completed,Critical
+EXC000393,REQ024050,2026-10-10 06:01:00,CORR024050,AuthService,AuthenticationError,Authentication failed for request,Error
+EXC000394,REQ024175,2026-10-10 20:00:00,CORR024175,InventoryService,InventoryUnavailableError,Inventory service is unavailable,Error
+EXC000395,REQ024275,2026-10-24 00:35:00,CORR024275,ProductService,ProductNotFoundError,Requested product was not found,Warning
+EXC000396,REQ024342,2026-10-13 17:48:00,CORR024342,PaymentService,PaymentGatewayError,External payment gateway returned an error,Critical
+EXC000397,REQ024356,2026-10-25 10:20:00,CORR024356,PaymentService,TransactionFailedError,Payment transaction could not be completed,Critical
+EXC000398,REQ024357,2026-10-08 19:34:00,CORR024357,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Error
+EXC000399,REQ024482,2026-10-06 04:28:00,CORR024482,PaymentService,PaymentGatewayError,External payment gateway returned an error,Critical
+EXC000400,REQ024545,2026-10-17 20:53:00,CORR024545,AuthService,TokenExpiredError,User token has expired,Critical
+EXC000401,REQ024590,2026-10-24 02:00:00,CORR024590,ProductService,SearchTimeoutError,Product search operation timed out,Warning
+EXC000402,REQ024621,2026-10-23 19:08:00,CORR024621,ProductService,ProductNotFoundError,Requested product was not found,Error
+EXC000403,REQ024641,2026-10-29 10:57:00,CORR024641,InventoryService,InventoryUnavailableError,Inventory service is unavailable,Warning
+EXC000404,REQ024657,2026-10-20 18:17:00,CORR024657,AuthService,AuthenticationError,Authentication failed for request,Error
+EXC000405,REQ024664,2026-10-17 13:08:00,CORR024664,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Error
+EXC000406,REQ024678,2026-10-10 01:41:00,CORR024678,OrderService,OrderProcessingError,Unable to process customer order,Error
+EXC000407,REQ024684,2026-10-24 04:20:00,CORR024684,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Error
+EXC000408,REQ024719,2026-10-03 19:57:00,CORR024719,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Error
+EXC000409,REQ024768,2026-10-02 15:05:00,CORR024768,OrderService,OrderProcessingError,Unable to process customer order,Error
+EXC000410,REQ024957,2026-10-17 17:07:00,CORR024957,ProductService,ProductNotFoundError,Requested product was not found,Critical
+EXC000411,REQ024961,2026-10-20 23:35:00,CORR024961,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Error
+EXC000412,REQ025047,2026-10-25 03:33:00,CORR025047,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Error
+EXC000413,REQ025060,2026-10-28 05:26:00,CORR025060,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Critical
+EXC000414,REQ025065,2026-10-27 11:57:00,CORR025065,ProductService,SearchTimeoutError,Product search operation timed out,Warning
+EXC000415,REQ025158,2026-10-13 13:50:00,CORR025158,OrderService,OrderProcessingError,Unable to process customer order,Error
+EXC000416,REQ025399,2026-10-10 11:12:00,CORR025399,InventoryService,StockUpdateError,Unable to update stock information,Error
+EXC000417,REQ025465,2026-10-21 08:46:00,CORR025465,InventoryService,StockUpdateError,Unable to update stock information,Error
+EXC000418,REQ025495,2026-10-11 20:57:00,CORR025495,PaymentService,PaymentGatewayError,External payment gateway returned an error,Error
+EXC000419,REQ025570,2026-10-19 16:32:00,CORR025570,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Error
+EXC000420,REQ025585,2026-10-04 18:21:00,CORR025585,PaymentService,TransactionFailedError,Payment transaction could not be completed,Error
+EXC000421,REQ025751,2026-10-13 13:50:00,CORR025751,OrderService,OrderProcessingError,Unable to process customer order,Warning
+EXC000422,REQ025847,2026-10-26 11:45:00,CORR025847,ProductService,ProductNotFoundError,Requested product was not found,Critical
+EXC000423,REQ026057,2026-10-24 23:22:00,CORR026057,AuthService,TokenExpiredError,User token has expired,Error
+EXC000424,REQ026081,2026-10-23 13:38:00,CORR026081,ProductService,ProductNotFoundError,Requested product was not found,Error
+EXC000425,REQ026088,2026-10-29 04:25:00,CORR026088,InventoryService,InventoryUnavailableError,Inventory service is unavailable,Error
+EXC000426,REQ026140,2026-10-11 10:27:00,CORR026140,OrderService,OrderProcessingError,Unable to process customer order,Error
+EXC000427,REQ026180,2026-10-18 22:30:00,CORR026180,ProductService,SearchTimeoutError,Product search operation timed out,Error
+EXC000428,REQ026199,2026-10-25 10:36:00,CORR026199,PaymentService,PaymentGatewayError,External payment gateway returned an error,Error
+EXC000429,REQ026283,2026-10-28 10:46:00,CORR026283,ProductService,SearchTimeoutError,Product search operation timed out,Error
+EXC000430,REQ026319,2026-10-05 22:26:00,CORR026319,ProductService,ProductNotFoundError,Requested product was not found,Error
+EXC000431,REQ026736,2026-10-28 02:01:00,CORR026736,InventoryService,InventoryUnavailableError,Inventory service is unavailable,Critical
+EXC000432,REQ026738,2026-10-14 02:30:00,CORR026738,ProductService,ProductNotFoundError,Requested product was not found,Error
+EXC000433,REQ026824,2026-10-03 10:09:00,CORR026824,PaymentService,PaymentGatewayError,External payment gateway returned an error,Error
+EXC000434,REQ026876,2026-10-13 08:24:00,CORR026876,InventoryService,StockUpdateError,Unable to update stock information,Error
+EXC000435,REQ026887,2026-10-05 13:18:00,CORR026887,AuthService,TokenExpiredError,User token has expired,Error
+EXC000436,REQ026921,2026-10-15 14:14:00,CORR026921,OrderService,OrderProcessingError,Unable to process customer order,Critical
+EXC000437,REQ026946,2026-10-25 09:49:00,CORR026946,PaymentService,PaymentGatewayError,External payment gateway returned an error,Error
+EXC000438,REQ027056,2026-10-04 09:44:00,CORR027056,InventoryService,StockUpdateError,Unable to update stock information,Error
+EXC000439,REQ027167,2026-10-12 11:51:00,CORR027167,AuthService,TokenExpiredError,User token has expired,Error
+EXC000440,REQ027203,2026-10-29 16:23:00,CORR027203,OrderService,OrderProcessingError,Unable to process customer order,Critical
+EXC000441,REQ027209,2026-10-25 06:25:00,CORR027209,PaymentService,PaymentGatewayError,External payment gateway returned an error,Error
+EXC000442,REQ027226,2026-10-08 16:27:00,CORR027226,ProductService,SearchTimeoutError,Product search operation timed out,Error
+EXC000443,REQ027234,2026-10-11 10:27:00,CORR027234,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Error
+EXC000444,REQ027309,2026-10-29 05:28:00,CORR027309,ProductService,ProductNotFoundError,Requested product was not found,Critical
+EXC000445,REQ027407,2026-10-25 10:59:00,CORR027407,OrderService,OrderProcessingError,Unable to process customer order,Error
+EXC000446,REQ027436,2026-10-30 11:15:00,CORR027436,ProductService,SearchTimeoutError,Product search operation timed out,Error
+EXC000447,REQ027559,2026-10-29 23:37:00,CORR027559,ProductService,SearchTimeoutError,Product search operation timed out,Error
+EXC000448,REQ027630,2026-10-24 23:41:00,CORR027630,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Error
+EXC000449,REQ027635,2026-10-15 07:46:00,CORR027635,PaymentService,TransactionFailedError,Payment transaction could not be completed,Critical
+EXC000450,REQ027684,2026-10-11 11:11:00,CORR027684,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Error
+EXC000451,REQ027931,2026-10-03 14:29:00,CORR027931,PaymentService,PaymentGatewayError,External payment gateway returned an error,Error
+EXC000452,REQ027980,2026-10-09 05:39:00,CORR027980,InventoryService,InventoryUnavailableError,Inventory service is unavailable,Warning
+EXC000453,REQ028144,2026-10-23 00:50:00,CORR028144,ProductService,ProductNotFoundError,Requested product was not found,Error
+EXC000454,REQ028154,2026-10-01 19:23:00,CORR028154,ProductService,ProductNotFoundError,Requested product was not found,Error
+EXC000455,REQ028249,2026-10-20 08:00:00,CORR028249,AuthService,TokenExpiredError,User token has expired,Error
+EXC000456,REQ028276,2026-10-02 08:42:00,CORR028276,ProductService,SearchTimeoutError,Product search operation timed out,Warning
+EXC000457,REQ028396,2026-10-26 04:00:00,CORR028396,ProductService,ProductNotFoundError,Requested product was not found,Error
+EXC000458,REQ028410,2026-10-12 10:19:00,CORR028410,ProductService,SearchTimeoutError,Product search operation timed out,Error
+EXC000459,REQ028413,2026-10-08 07:27:00,CORR028413,PaymentService,TransactionFailedError,Payment transaction could not be completed,Error
+EXC000460,REQ028426,2026-10-05 12:23:00,CORR028426,AuthService,TokenExpiredError,User token has expired,Warning
+EXC000461,REQ028506,2026-10-24 03:14:00,CORR028506,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Warning
+EXC000462,REQ028585,2026-10-21 00:49:00,CORR028585,ProductService,SearchTimeoutError,Product search operation timed out,Error
+EXC000463,REQ028725,2026-10-25 09:02:00,CORR028725,PaymentService,TransactionFailedError,Payment transaction could not be completed,Error
+EXC000464,REQ028733,2026-10-14 13:51:00,CORR028733,ProductService,ProductNotFoundError,Requested product was not found,Critical
+EXC000465,REQ028804,2026-10-15 14:44:00,CORR028804,InventoryService,InventoryUnavailableError,Inventory service is unavailable,Critical
+EXC000466,REQ028835,2026-10-22 20:47:00,CORR028835,ProductService,ProductNotFoundError,Requested product was not found,Error
+EXC000467,REQ028901,2026-10-22 01:40:00,CORR028901,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Error
+EXC000468,REQ028926,2026-10-24 13:52:00,CORR028926,PaymentService,TransactionFailedError,Payment transaction could not be completed,Critical
+EXC000469,REQ028999,2026-10-15 11:13:00,CORR028999,ProductService,SearchTimeoutError,Product search operation timed out,Error
+EXC000470,REQ029085,2026-10-17 01:48:00,CORR029085,PaymentService,TransactionFailedError,Payment transaction could not be completed,Error
+EXC000471,REQ029231,2026-10-06 05:54:00,CORR029231,ProductService,ProductNotFoundError,Requested product was not found,Critical
+EXC000472,REQ029233,2026-10-04 21:29:00,CORR029233,AuthService,TokenExpiredError,User token has expired,Warning
+EXC000473,REQ029365,2026-10-01 18:50:00,CORR029365,OrderService,DatabaseTimeoutError,Database operation exceeded timeout,Critical
+EXC000474,REQ029563,2026-10-21 15:15:00,CORR029563,OrderService,OrderProcessingError,Unable to process customer order,Critical
+EXC000475,REQ029586,2026-10-13 19:20:00,CORR029586,PaymentService,PaymentGatewayError,External payment gateway returned an error,Error
+EXC000476,REQ029601,2026-10-24 10:40:00,CORR029601,AuthService,AuthenticationError,Authentication failed for request,Error
+EXC000477,REQ029611,2026-10-23 09:31:00,CORR029611,AuthService,AuthenticationError,Authentication failed for request,Error
+EXC000478,REQ029681,2026-10-17 05:05:00,CORR029681,OrderService,OrderProcessingError,Unable to process customer order,Warning
+EXC000479,REQ029696,2026-10-23 21:08:00,CORR029696,OrderService,OrderProcessingError,Unable to process customer order,Error
+EXC000480,REQ029731,2026-10-03 16:11:00,CORR029731,PaymentService,TransactionFailedError,Payment transaction could not be completed,Error
+EXC000481,REQ029772,2026-10-24 07:25:00,CORR029772,InventoryService,InventoryUnavailableError,Inventory service is unavailable,Critical
+EXC000482,REQ029971,2026-10-22 02:37:00,CORR029971,OrderService,OrderProcessingError,Unable to process customer order,Error
+EXC000483,REQ029998,2026-10-15 13:51:00,CORR029998,AuthService,TokenExpiredError,User token has expired,Warning
